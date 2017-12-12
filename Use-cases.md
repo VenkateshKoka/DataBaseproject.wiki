@@ -23,4 +23,11 @@ The following are the descriptions to test the various use cases of the project.
 7. USE CASE - Instructions to test a domain object related to another domain object : A comment object belonging to a movie. No restrictions on the number of comments for a particular movie.
   On the detailed movie description, there is option at the bottom of the page, enabling the user to comment on a particular movie. This comment object is then integrated to the movie object and whenever the movie is retrieved again, the comments are also displayed.
 
+8. USE CASE - Instructions to test an admin creates a user
+On the profile page of admin, travel to admin page by clicking the "Admin" on the top right section of page. Now the Admin page has "Users" displayed as a clickable link. Clicking the link, takes the admin, where CRUD operations on the user are made. Fills the details like username, password etc and click the "create" link below. This creates a new user. Default role is "USER".
 
+9. USE CASE - Instructions to test an admin lists all users.
+On the profile page of admin, travel to admin page by clicking the "Admin" on the top right section of page. Now the Admin page has "Users" displayed as a clickable link. Clicking the link, takes the admin, where all the users are displayed in the below part of page.
+
+10. USE CASE - Instructions to test an admin edits/updates a particular user.
+On the profile page of admin, travel to admin page by clicking the "Admin" on the top right section of page. Now the Admin page has "Users" displayed as a clickable link. Clicking the link, takes the admin, where CRUD operations on the user are made. Click the edit image displayed for each user and now fields above are populated with the user details. Now any changes to the user object can be made and now, clicking the "Update" button makes the user object to update it's  values.
