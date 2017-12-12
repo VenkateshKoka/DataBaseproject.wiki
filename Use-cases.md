@@ -12,4 +12,15 @@ The following are the descriptions to test the various use cases of the project.
  After Searching by a movie name, the results are displayed. On clicking any particular movie, opens up a new page with a detailed description of that particular movie.
 
 4. USE CASE - Instructions to test a user views all domain objects related to the user: a critic sees all their movie reviews listed in their profile page.
+ On the profile page of the critic, clicking the button "my reviews" takes the user to a page displaying all the movie reviews he created.
+
+5. USE CASE - Instructions to test a user views all other users related to the user : user sees all other users they are following and sees users that are following them.
+  On the profile page of every user, under two headings, "follows" and "followed by", information regarding the users who are followed by the current user and the users who follows the current user, is displayed respectively.
+
+6. USE CASE - Instructions to test a user related to a domain object: a user bookmarks their favorite Movie.
+   On  the detailed movie description page, the button "add movie to favorites" saves the movie to the list of favorite movies for the current user. These favorite movies can be seen in profile page, by clicking "Liked Movies".
+
+7. USE CASE - Instructions to test a domain object related to another domain object : A comment object belonging to a movie. No restrictions on the number of comments for a particular movie.
+  On the detailed movie description, there is option at the bottom of the page, enabling the user to comment on a particular movie. This comment object is then integrated to the movie object and whenever the movie is retrieved again, the comments are also displayed.
+
 
