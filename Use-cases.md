@@ -31,3 +31,6 @@ On the profile page of admin, travel to admin page by clicking the "Admin" on th
 
 10. USE CASE - Instructions to test an admin edits/updates a particular user.
 On the profile page of admin, travel to admin page by clicking the "Admin" on the top right section of page. Now the Admin page has "Users" displayed as a clickable link. Clicking the link, takes the admin, where CRUD operations on the user are made. Click the edit image displayed for each user and now fields above are populated with the user details. Now any changes to the user object can be made and now, clicking the "Update" button makes the user object to update it's  values.
+
+11. USE CASE - Instructions to test an admin removes a user.
+    On the profile page of admin, travel to admin page by clicking the "Admin" on the top right section of page. Now the Admin page has "Users" displayed as a clickable link. Clicking the link, takes the admin, where CRUD operations on the user are made. Click the remove image(cross) displayed for each user deletes the user.
